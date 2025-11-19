@@ -1,0 +1,5 @@
+{
+  "name": "LayerAI - Text Behind Image",
+  "description": "An AI-powered design tool that seamlessly blends text behind image subjects using the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
